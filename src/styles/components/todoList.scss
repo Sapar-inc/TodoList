@@ -1,0 +1,103 @@
+.todo-list {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  font-family: sans-serif;
+  background-color: $c-bg-main;
+  border-radius: 12px;
+  box-shadow: 0 0 10px $c-shadow-color;
+
+  &-input-text,
+  &-input-date {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid $c-border-color;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: $c-white;
+    color: $c-text-main;
+  }
+
+  &-btn-add {
+    padding: 10px 20px;
+    background-color: $c-btn-primary;
+    color: $c-white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+
+    &:hover {
+      background-color: $c-btn-primary-hover;
+    }
+  }
+
+  &-ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+  }
+
+  &-li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: $c-card-bg;
+    border: 1px solid $c-gray-light;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+
+  &-text {
+    flex: 1;
+    font-size: 16px;
+    color: $c-text-main;
+
+    &-done {
+      text-decoration: line-through;
+      color: $c-gray-dark;
+    }
+  }
+
+  &-btn-toggle,
+  &-btn-remove {
+    margin-left: 10px;
+    padding: 6px 12px;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: $c-black;
+  }
+
+  &-btn-toggle {
+    background-color: $c-btn-warning;
+
+    &:hover {
+      background-color: $c-btn-warning-hover;
+    }
+  }
+
+  &-btn-remove {
+    background-color: $c-btn-danger;
+    color: $c-white;
+
+    &:hover {
+      background-color: $c-btn-danger-hover;
+    }
+  }
+
+  &-error {
+    color: $c-error;
+    margin-top: 10px;
+  }
+
+  &-empty {
+    color: $c-gray-dark;
+    margin-top: 20px;
+    text-align: center;
+  }
+}
